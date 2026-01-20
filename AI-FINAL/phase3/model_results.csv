@@ -1,0 +1,8 @@
+Model,Acc. on Training Set,Acc. on Validation Set
+Random baseline classifier,72.70%,72.67%
+Neural network model (64-32-16-8-1),72.12%,71.33%
+Neural network model (32-16-8-1),72.54%,71.67%
+Neural network model (16-8-1),72.79%,71.33%
+Neural network model (8-1),73.12%,72.33%
+Neural network model (4-1),72.12%,71.33%
+Neural network model (2-1),72.87%,72.33%
